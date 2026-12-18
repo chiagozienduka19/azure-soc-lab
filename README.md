@@ -17,6 +17,7 @@ All VMs run in one Azure resource group on a private virtual network. Network se
 | Detection | MITRE ATT&CK | Event IDs | Status |
 |---|---|---|---|
 | [Local Admin Account Creation](detections/local-admin-account-creation.md) | T1136.001, T1098 | 4720, 4724, 4732 | Tested |
+| [RDP Brute Force](detections/rdp-brute-force.md) | T1110 | 4625, 4624 | Tested |
 
 ## How each detection is built
 1. Simulate the technique on win-target
@@ -36,5 +37,4 @@ Splunk SPL, Windows Security event log analysis, MITRE ATT&CK mapping, Azure VM 
 Public IP addresses, passwords, keys and Azure IDs are kept out of this repo on purpose. Screenshots are cropped to remove IP addresses.
 
 ## Planned detections
-- RDP brute force from Kali-attacker (T1110)
 - Suspicious process execution with Sysmon (T1059)
