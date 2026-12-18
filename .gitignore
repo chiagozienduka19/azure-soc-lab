@@ -1,0 +1,20 @@
+# Keys and secrets — never commit these
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+.env
+*.env
+secrets/
+credentials*
+# Raw exports that may contain IPs or hostnames
+*.rdp
+*.evtx
+raw-logs/
+exports/
+# Personal working notes
+private-notes/
+notes-local.md
+# Mac system files
+.DS_Store
