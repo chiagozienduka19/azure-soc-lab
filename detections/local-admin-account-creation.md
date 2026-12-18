@@ -25,6 +25,19 @@ net localgroup Administrators svc-test /add
 ```
 Splunk returned event 4720 (account created) followed seconds later by event 4732 (added to Administrators) for the same account.
 
+## Evidence
+**Detection query returning the 4732 event (added to Administrators):**
+
+![Splunk search showing event 4732](../screenshots/01-splunk-search-4732-administrators.png)
+
+**Events 4720 and 4732 for the same account, seconds apart:**
+
+![Splunk results for 4720 and 4732](../screenshots/02-splunk-4720-4732-results.png)
+
+**Cleanup confirmed with net user:**
+
+![net user output after cleanup](../screenshots/03-cleanup-net-user.png)
+
 ## Cleanup
 ```powershell
 net user svc-test /delete
