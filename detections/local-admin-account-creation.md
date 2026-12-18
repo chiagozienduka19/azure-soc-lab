@@ -13,7 +13,7 @@ Attackers who gain access to a host often create a new local account and add it 
 
 ## Detection logic (SPL)
 ```spl
-index=wineventlog EventCode IN (4720, 4732)
+index=wineventlog EventCode IN (4720, 4724, 4732)
 | table _time, EventCode, Account_Name, Message
 ```
 
