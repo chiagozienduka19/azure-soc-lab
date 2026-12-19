@@ -30,3 +30,6 @@ A benign encoded command run on win-target to produce the technique safely:
 
 ## Result
 One row: powershell.exe as Image and ParentImage, user win-target\labadmin, with the Base64 string in CommandLine.
+
+## Screenshot
+![Encoded PowerShell](../screenshots/08-encoded-powershell.png)
