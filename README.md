@@ -27,6 +27,11 @@ Splunk dashboard showing three detections running on live lab data: failed RDP l
 | [Encoded PowerShell](detections/encoded-powershell.md) | T1059.001, T1027 | Sysmon 1 | Tested 
 | [Scheduled Task Persistence](detections/scheduled-task-persistence.md) | T1053.005, T1036 | 4698 | Tested |
 
+## Incident Reports
+| Report | Summary | Severity |
+|---|---|---|
+| [IR-2026-001](incident-reports/IR-2026-001-rdp-brute-force.md) | RDP brute force from an internal host leading to a valid logon (T1110, T1078) | High |
+
 ## How each detection is built
 1. Simulate the technique on win-target
 2. Find the resulting events in Splunk
