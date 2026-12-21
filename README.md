@@ -16,7 +16,7 @@ All VMs run in one Azure resource group on a private virtual network. Network se
 
 Splunk dashboard showing three detections running on live lab data: failed RDP logons (T1110), a brute force that succeeded (19 failures then a valid logon from the Kali host, T1110 + T1078), and encoded PowerShell execution caught by Sysmon (T1059.001 / T1027).
 
-![SOC Detections dashboard](screenshots/09-soc-dashboard.png)
+![SOC Detections dashboard](screenshots/14-soc-dashboard-4-panels.png)
 
 ## Detections
 | Detection | MITRE ATT&CK | Event IDs | Status |
@@ -24,7 +24,8 @@ Splunk dashboard showing three detections running on live lab data: failed RDP l
 | [Local Admin Account Creation](detections/local-admin-account-creation.md) | T1136.001, T1098 | 4720, 4724, 4732 | Tested |
 | [RDP Brute Force](detections/rdp-brute-force.md) | T1110 | 4625, 4624 | Tested |
 | [Successful Brute Force](detections/successful-brute-force.md) | T1110, T1078 | 4625, 4624 | Tested |
-| [Encoded PowerShell](detections/encoded-powershell.md) | T1059.001, T1027 | Sysmon 1 | Tested |
+| [Encoded PowerShell](detections/encoded-powershell.md) | T1059.001, T1027 | Sysmon 1 | Tested 
+| [Scheduled Task Persistence](detections/scheduled-task-persistence.md) | T1053.005, T1036 | 4698 | Tested |
 
 ## How each detection is built
 1. Simulate the technique on win-target
